@@ -1,0 +1,1 @@
+function e(e){let t=e,n=new Set;return{get:()=>t,set(e){t=e,n.forEach(t=>t(e))},on(e){return n.add(e),()=>n.delete(e)}}}var t=e(null);export{t};
