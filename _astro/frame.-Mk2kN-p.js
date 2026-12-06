@@ -1,0 +1,1 @@
+var e=[],t=[],n=0,r=()=>{};function i(r){n=0;let i=e;e=t,t=i;for(let e=0;e<i.length;e++)try{i[e](r)}catch(e){setTimeout(()=>{throw e})}i.length=0}function a(t){e.includes(t)||e.push(t),n||=requestAnimationFrame(i)}function o(i){let a=e.indexOf(i);a>=0&&e.splice(a,1);let o=t.indexOf(i);o>=0&&(t[o]=r),!e.length&&n&&(cancelAnimationFrame(n),n=0)}export{a as n,o as t};
